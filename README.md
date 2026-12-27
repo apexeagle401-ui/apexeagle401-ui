@@ -1,185 +1,56 @@
-````html
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:050505,30:300000,65:080808,100:001A0D&text=AMIT.exe&fontSize=90&fontColor=FF2020&stroke=FF2020&strokeWidth=2&animation=twinkling&desc=UNDERGROUND%20CYBERSPACE&descSize=20&descColor=00FF88&descAlignY=75"/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&duration=2500&pause=900&color=00FF88&center=true&vCenter=true&width=850&lines=%3E+SYSTEM+INITIALIZED...;%3E+ACCESS+GRANTED+%3A+AMIT.exe;%3E+CYBERSECURITY+%7C+ETHICAL+HACKING;%3E+THINK+LIKE+AN+ATTACKER;%3E+DEFEND+LIKE+A+PRO."/>
-
-<br>
-
-<img src="https://img.shields.io/badge/IDENTITY-AMIT.exe-FF2020?style=for-the-badge&labelColor=050505"/>
-<img src="https://img.shields.io/badge/MODE-UNDERGROUND-00FF88?style=for-the-badge&labelColor=050505"/>
-<img src="https://komarev.com/ghpvc/?username=apexeagle401-ui&style=for-the-badge&color=00FF88&label=INTRUSIONS"/>
-
-</div>
-
+![AMIT.exe — Underground Cyberspace](https://capsule-render.vercel.app/api?type=venom&height=220&color=0:050505,35:260000,70:080808,100:002b19&text=AMIT.exe&fontSize=82&fontColor=ff3030&stroke=ff3030&strokeWidth=2&animation=twinkling&desc=UNDERGROUND%20CYBERSPACE&descSize=18&descColor=00ff88&descAlignY=76)
+<p align="center">
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=18&duration=2600&pause=850&color=00FF88&center=true&vCenter=true&width=780&lines=%3E+SYSTEM+INITIALIZED...;%3E+IDENTITY%3A+AMIT.exe;%3E+CYBERSECURITY+%7C+ETHICAL+HACKING;%3E+LEARN.+BUILD.+SECURE.)
+![Profile views](https://komarev.com/ghpvc/?username=apexeagle401-ui&style=for-the-badge&color=00ff88&label=PROFILE+VIEWS)
+![GitHub followers](https://img.shields.io/github/followers/apexeagle401-ui?style=for-the-badge&color=ff3030&labelColor=080808)
+![GitHub stars](https://img.shields.io/github/stars/apexeagle401-ui?style=for-the-badge&color=00ff88&labelColor=080808)
+</p>
 ---
-
-<table>
-<tr>
-<td width="55%">
-
-## ☠️ `root@amit:~# whoami`
-
+`root@amit:~$ whoami`
 ```text
-NAME       : AMIT KUMAR
-CODENAME   : APEX EAGLE
-USERNAME   : apexeagle401-ui
-ROLE       : ASPIRING DEVELOPER
-INTEREST   : CYBERSECURITY
-ENVIRONMENT: LINUX / WINDOWS
-STATUS     : LEARNING
-LOCATION   : INDIA
-````
-
-\</td>
-\<td width="45%">
-
-## 🔴 `SYSTEM STATUS`
-
-```text
-[ SYSTEM ONLINE ]
-
-> Python       [LEARNING]
-> Linux        [LEARNING]
-> Networking   [LEARNING]
-> Cybersecurity[LEARNING]
-> Web Dev      [BUILDING]
-
-[ ACCESS GRANTED ]
+┌──────────────────────────────────────────────┐
+│                 USER PROFILE                 │
+├──────────────────────────────────────────────┤
+│ NAME       : AMIT KUMAR                      │
+│ HANDLE     : apexeagle401-ui                 │
+│ CODENAME   : APEX EAGLE                      │
+│ ROLE       : ASPIRING DEVELOPER              │
+│ INTEREST   : CYBERSECURITY & ETHICAL HACKING │
+│ STATUS     : LEARNING / BUILDING             │
+│ LOCATION   : INDIA                           │
+└──────────────────────────────────────────────┘
 ```
-
-\</td>
-\</tr>
-\</table>
-
+> “Think like an attacker. Learn to build better defences.”
+`01 // ABOUT`
+I'm Amit Kumar — an aspiring developer interested in cybersecurity, ethical hacking and programming. I'm learning step by step, building projects and improving my technical skills.
+Currently learning: Python, Linux, networking and web development.
+Interested in: security fundamentals, web security and problem-solving.
+Goal: build useful projects and become a skilled cybersecurity professional.
+`02 // TECH ARSENAL`
+![Tech stack](https://skillicons.dev/icons?i=python,html,css,js,linux,bash,git,github,vscode&theme=dark)
+`03 // SECURITY INTERESTS`
+![Ethical Hacking](https://img.shields.io/badge/ETHICAL_HACKING-111111?style=for-the-badge&logo=kalilinux&logoColor=ff3030)
+![Web Security](https://img.shields.io/badge/WEB_SECURITY-111111?style=for-the-badge&logo=googlechrome&logoColor=00ff88)
+![Networking](https://img.shields.io/badge/NETWORKING-111111?style=for-the-badge&logo=cisco&logoColor=00d9ff)
+![Python](https://img.shields.io/badge/PYTHON-111111?style=for-the-badge&logo=python&logoColor=ffd43b)
+![Linux](https://img.shields.io/badge/LINUX-111111?style=for-the-badge&logo=linux&logoColor=ffffff)
+`04 // GITHUB INTELLIGENCE`
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=apexeagle401-ui&show_icons=true&hide_border=true&bg_color=080808&title_color=ff3030&icon_color=00ff88&text_color=ffffff)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=apexeagle401-ui&layout=compact&hide_border=true&bg_color=080808&title_color=ff3030&text_color=ffffff)
+![GitHub streak](https://streak-stats.demolab.com/?user=apexeagle401-ui&theme=dark&hide_border=true&background=080808&ring=ff3030&fire=00ff88&currStreakLabel=00ff88)
+`05 // ACTIVITY MONITOR`
+![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=apexeagle401-ui&bg_color=080808&color=00ff88&line=ff3030&point=ffffff&area=true&hide_border=true)
+`06 // PROJECT DATABASE`
+![Explore repositories](https://img.shields.io/badge/OPEN_PROJECT_DATABASE-00ff88?style=for-the-badge&logo=github&logoColor=black)
+`07 // ESTABLISH CONNECTION`
+![YouTube](https://img.shields.io/badge/YOUTUBE-ff3030?style=for-the-badge&logo=youtube&logoColor=white)
+![Telegram](https://img.shields.io/badge/TELEGRAM-0088cc?style=for-the-badge&logo=telegram&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-ffffff?style=for-the-badge&logo=github&logoColor=black)
 ---
-
-## `01 // IDENTITY`
-
-\<div align="center">
-
-### THE PERSON BEHIND THE TERMINAL
-
-**I'M AMIT KUMAR**
-
-An aspiring developer exploring the world of Cybersecurity, Ethical Hacking and Programming.
-
-I believe in understanding technology, building useful projects and continuously improving my skills.
-
-\<br>
-
-`THINK DIFFERENTLY // BUILD FEARLESSLY`
-
-\</div>
-
----
-
-## `02 // TECH ARSENAL`
-
-\<div align="center">
-
-\<img src="[https://skillicons.dev/icons?i=python,html,css,js,linux,bash,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,html,css,js,linux,bash,git,github,vscode\&theme=dark)"/>
-
-\</div>
-
----
-
-## `03 // CYBERSECURITY OPERATIONS`
-
-\<div align="center">
-
-\<img src="[https://img.shields.io/badge/ETHICAL_HACKING-FF2020?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/ETHICAL_HACKING-FF2020?style=for-the-badge\&logo=kalilinux\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/WEB_SECURITY-00FF88?style=for-the-badge&logo=googlechrome&logoColor=black](https://img.shields.io/badge/WEB_SECURITY-00FF88?style=for-the-badge\&logo=googlechrome\&logoColor=black)"/>
-\<img src="[https://img.shields.io/badge/NETWORKING-00D9FF?style=for-the-badge&logo=cisco&logoColor=black](https://img.shields.io/badge/NETWORKING-00D9FF?style=for-the-badge\&logo=cisco\&logoColor=black)"/>
-
-\<img src="[https://img.shields.io/badge/PYTHON-FFD43B?style=for-the-badge&logo=python&logoColor=black](https://img.shields.io/badge/PYTHON-FFD43B?style=for-the-badge\&logo=python\&logoColor=black)"/>
-\<img src="[https://img.shields.io/badge/LINUX-FFFFFF?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/LINUX-FFFFFF?style=for-the-badge\&logo=linux\&logoColor=black)"/>
-\<img src="[https://img.shields.io/badge/WEB_DEVELOPMENT-FF2020?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/WEB_DEVELOPMENT-FF2020?style=for-the-badge\&logo=html5\&logoColor=white)"/>
-
-\</div>
-
----
-
-## `04 // GITHUB INTELLIGENCE`
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=apexeagle401-ui&show_icons=true&hide_border=true&bg_color=050505&title_color=FF2020&icon_color=00FF88&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=apexeagle401-ui\&show_icons=true\&hide_border=true\&bg_color=050505\&title_color=FF2020\&icon_color=00FF88\&text_color=FFFFFF)"/>
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=apexeagle401-ui&layout=compact&hide_border=true&bg_color=050505&title_color=FF2020&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=apexeagle401-ui\&layout=compact\&hide_border=true\&bg_color=050505\&title_color=FF2020\&text_color=FFFFFF)"/>
-
-\<br>\<br>
-
-\<img width="75%" src="[https://streak-stats.demolab.com/?user=apexeagle401-ui&theme=dark&hide_border=true&background=050505&ring=FF2020&fire=00FF88&currStreakLabel=00FF88](https://streak-stats.demolab.com/?user=apexeagle401-ui\&theme=dark\&hide_border=true\&background=050505\&ring=FF2020\&fire=00FF88\&currStreakLabel=00FF88)"/>
-
-\</div>
-
----
-
-## `05 // ACTIVITY MONITOR`
-
-\<div align="center">
-
-\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=apexeagle401-ui&bg_color=050505&color=00FF88&line=FF2020&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=apexeagle401-ui\&bg_color=050505\&color=00FF88\&line=FF2020\&point=FFFFFF\&area=true\&hide_border=true)"/>
-
-\</div>
-
----
-
-## `06 // PROJECT DATABASE`
-
-\<div align="center">
-
-\<a href="[https://github.com/apexeagle401-ui?tab=repositories](https://github.com/apexeagle401-ui?tab=repositories)">
-
-\<img src="[https://img.shields.io/badge/ACCESS-PROJECT_DATABASE-00FF88?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/ACCESS-PROJECT_DATABASE-00FF88?style=for-the-badge\&logo=github\&logoColor=black)"/>
-
-\</a>
-
-\</div>
-
----
-
-## `07 // ESTABLISH CONNECTION`
-
-\<div align="center">
-
-\<a href="[https://youtube.com/@apexeagle-i4m](https://youtube.com/@apexeagle-i4m)">
-\<img src="[https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)"/>
-\</a>
-
-\<a href="[https://t.me/apexeagle401](https://t.me/apexeagle401)">
-\<img src="[https://img.shields.io/badge/TELEGRAM-0088CC?style=for-the-badge&logo=telegram&logoColor=white](https://img.shields.io/badge/TELEGRAM-0088CC?style=for-the-badge\&logo=telegram\&logoColor=white)"/>
-\</a>
-
-\<a href="[https://github.com/apexeagle401-ui](https://github.com/apexeagle401-ui)">
-\<img src="[https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge\&logo=github\&logoColor=black)"/>
-\</a>
-
-\</div>
-
----
-
-\<div align="center">
-
-```text
-╔══════════════════════════════════════╗
-║          AMIT.exe                    ║
-║                                      ║
-║  SYSTEM       : OPERATIONAL          ║
-║  KNOWLEDGE    : EXPANDING            ║
-║  CURIOSITY    : UNLIMITED            ║
-║  MISSION      : MASTER CYBERSECURITY ║
-║                                      ║
-║  LEARN // BUILD // SECURE            ║
-╚══════════════════════════════════════╝
-```
-
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0\:FF2020,50:080808,100:00FF88&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:FF2020,50:080808,100:00FF88\&height=120\&section=footer)"/>
-
-**[ END OF TRANSMISSION ]**
-
-\</div> \`\`\`
+<p align="center">
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:ff3030,50:080808,100:00ff88&height=110&section=footer)
+`AMIT.exe // END OF TRANSMISSION`
+LEARN // BUILD // SECURE
+</p>
 
 
