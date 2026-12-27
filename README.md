@@ -36,7 +36,7 @@ Location   : India
 
 ## `01 // ABOUT ME`
 
-<img align="right" width="145" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width="145" src="C:\Users\ASUS\Downloads\dextop.img.jpeg"/>
 
 - 👨‍💻 Hi, I'm **Amit Kumar**.
 - 🔐 Interested in Cybersecurity.
