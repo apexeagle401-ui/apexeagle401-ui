@@ -1,5 +1,73 @@
-## Hi there 👋
+<div align="center">
 
+# 👨‍💻 AMIT KUMAR
+
+### ⚡ Aspiring Developer | Cybersecurity Learner
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;Learning+Cybersecurity;Exploring+Python+%26+Linux;Building+Something+Awesome!" />
+
+</div>
+
+---
+
+## 🧑‍💻 ABOUT ME
+
+- 👋 Hi, I'm Amit Kumar.
+- 💻 Interested in Technology & Programming.
+- 🔐 Learning Cybersecurity.
+- 🐍 Exploring Python.
+- 🐧 Learning Linux.
+- 🚀 Working on my development journey.
+
+---
+
+## 🛠️ TECH STACK
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,linux,git,github,vscode" />
+
+</p>
+
+---
+
+## 📊 GITHUB STATISTICS
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=apexeagle401-ui&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=apexeagle401-ui&theme=tokyonight&hide_border=true" />
+
+</p>
+
+---
+
+## 🐍 CONTRIBUTION SNAKE
+
+![Snake animation](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)
+
+---
+
+## 🌐 CONNECT WITH ME
+
+<p align="center">
+
+<a href="https://github.com/apexeagle401-ui">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+### ⚡ LEARN • BUILD • REPEAT ⚡
+
+**Thanks for visiting my profile!**
+
+</div>
 <!--
 **apexeagle401-ui/apexeagle401-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
