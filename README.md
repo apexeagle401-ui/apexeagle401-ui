@@ -63,19 +63,7 @@
 ![Python](https://img.shields.io/badge/PYTHON-111111?style=for-the-badge&logo=python&logoColor=ffd43b)
 ![Linux](https://img.shields.io/badge/LINUX-111111?style=for-the-badge&logo=linux&logoColor=ffffff)
 
-</div>
 
-<h2 align="center">🔥 GITHUB INTELLIGENCE 🔥</h2>
-
-<div align="center">
-
-<img width="49%"
-src="https://github-readme-stats.vercel.app/api?username=apexeagle401-ui&show_icons=true&theme=dark&bg_color=0D0D0D&title_color=FF2D2D&text_color=FFFFFF&icon_color=00FF88&border_color=FF2D2D&hide_border=false"/>
-
-<img width="49%"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=apexeagle401-ui&layout=compact&theme=dark&bg_color=0D0D0D&title_color=FF2D2D&text_color=FFFFFF&border_color=FF2D2D"/>
-
-</div>
 
 ## `06 // CONTRIBUTION ACTIVITY`
 
