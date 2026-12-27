@@ -49,19 +49,33 @@
 
 ---
 
-## 🌐 CONNECT WITH ME
+<h2 align="center">📩 CONTACT ME</h2>
+
+<p align="center">
+  Let's Connect and Build Something Amazing! 🚀
+</p>
 
 <p align="center">
 
+<a href="https://youtube.com/@apexeagle-i4m?si=D2k2uO91n-KeKjpz">
+<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+</a>
+
+<a href="https://t.me/apexeagle401">
+<img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
+</a>
+
 <a href="https://github.com/apexeagle401-ui">
-<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </p>
 
 ---
 
-<div align="center">
+<p align="center">
+  ⚡ <b>LEARN • BUILD • EXPLORE • REPEAT</b> ⚡
+</p>
 
 ### ⚡ LEARN • BUILD • REPEAT ⚡
 
