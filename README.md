@@ -182,13 +182,4 @@ I believe in understanding technology, building useful projects and continuously
 
 \</div> \`\`\`
 
-## ⚠️ एक जरूरी Upgrade बाकी है
-
-तुम्हारे reference screenshot में जो सबसे आकर्षक चीज थी, वह था तुम्हारा बड़ा Hacker Banner और तुम्हारी Hacker-style फोटो।
-
-उसके लिए अलग से एक Custom Banner Image बनाकर Repository में `hacker-banner.png` नाम से डालना होगा। ऊपर वाला README अभी उस image को इस्तेमाल नहीं करता।
-
-**मेरा सुझाव:** पहले इस README को Commit करो। फिर हम तुम्हारी असली फोटो से Mr. Robot inspired red-and-black banner बनाएँगे और उसे सबसे ऊपर लगाएंगे।
-
-इससे तुम्हारी Profile का लुक और ज्यादा शानदार होगा। ☠️
 
