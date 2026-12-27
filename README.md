@@ -65,15 +65,15 @@
 
 </div>
 
-## `05 // GITHUB INTELLIGENCE`
+<h2 align="center">🔥 GITHUB INTELLIGENCE 🔥</h2>
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=apexeagle401-ui&show_icons=true&hide_border=true&bg_color=080808&title_color=ff3030&icon_color=00ff88&text_color=ffffff)
+<img width="49%"
+src="https://github-readme-stats.vercel.app/api?username=apexeagle401-ui&show_icons=true&theme=dark&bg_color=0D0D0D&title_color=FF2D2D&text_color=FFFFFF&icon_color=00FF88&border_color=FF2D2D&hide_border=false"/>
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=apexeagle401-ui&layout=compact&hide_border=true&bg_color=080808&title_color=ff3030&text_color=ffffff)
-
-![GitHub streak](https://streak-stats.demolab.com/?user=apexeagle401-ui&theme=dark&hide_border=true&background=080808&ring=ff3030&fire=00ff88&currStreakLabel=00ff88)
+<img width="49%"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=apexeagle401-ui&layout=compact&theme=dark&bg_color=0D0D0D&title_color=FF2D2D&text_color=FFFFFF&border_color=FF2D2D"/>
 
 </div>
 
