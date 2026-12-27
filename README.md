@@ -1,142 +1,130 @@
-```html
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:000000,50:001B2E,100:00FF9C&text=AMIT%20KUMAR&fontSize=55&fontColor=00FF9C&fontAlignY=38&desc=CYBER%20SPACE%20%7C%20DEVELOPER%20%7C%20SECURITY%20LEARNER&descSize=15&descAlignY=60&animation=twinkling"/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=800&color=00FF9C&center=true&vCenter=true&width=750&lines=INITIALIZING+CYBER+PROFILE...;ACCESS+GRANTED+%3E+AMIT+KUMAR;LEARNING+CYBERSECURITY+%26+ETHICAL+HACKING;EXPLORE.+CODE.+SECURE.;WELCOME+TO+MY+DIGITAL+WORLD." />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:000000,50:003B2F,100:00FF88&text=AMIT.exe&fontColor=00FF88&fontSize=75&fontAlignY=55&animation=fadeIn"/>
 
 <br>
 
-<img src="https://img.shields.io/badge/PROFILE-ONLINE-00ff9c?style=for-the-badge&logo=github&logoColor=black"/>
-<img src="https://img.shields.io/badge/SECURITY-LEARNER-00d9ff?style=for-the-badge&logo=linux&logoColor=black"/>
-<img src="https://komarev.com/ghpvc/?username=apexeagle401-ui&style=for-the-badge&color=00ff9c&label=PROFILE+VISITORS"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&duration=2500&pause=700&color=00FF88&center=true&vCenter=true&width=650&lines=%3E+Initializing+system...;%3E+Welcome+to+my+digital+world;%3E+Cybersecurity+%7C+Python+%7C+Linux;%3E+Think+like+an+attacker.+Defend+like+a+pro." />
+
+<br>
+
+<img src="https://img.shields.io/badge/SYSTEM-ONLINE-00FF88?style=flat-square&labelColor=000000"/>
+<img src="https://img.shields.io/badge/IDENTITY-AMIT.exe-00FF88?style=flat-square&labelColor=000000"/>
+<img src="https://komarev.com/ghpvc/?username=apexeagle401-ui&style=flat-square&color=00FF88&label=VISITORS"/>
 
 </div>
 
 ---
 
-## `root@amit:~$ whoami`
+### `root@amit:~# cat identity.txt`
 
-```bash
-┌──(amit㉿cyber-space)-[~]
-└─$ whoami
-
-Name       : Amit Kumar
-Username   : apexeagle401-ui
-Role       : Aspiring Developer
-Interest   : Cybersecurity & Ethical Hacking
-Mindset    : Learn | Build | Secure
-Status     : Always Learning...
-Location   : India
+```text
+╔══════════════════════════════════════╗
+║          USER IDENTIFICATION         ║
+╠══════════════════════════════════════╣
+║  USER     : AMIT KUMAR               ║
+║  HANDLE   : apexeagle401-ui          ║
+║  DOMAIN   : CYBERSECURITY            ║
+║  OS       : LINUX / WINDOWS          ║
+║  STATUS   : LEARNING & BUILDING      ║
+║  LOCATION : INDIA                    ║
+╚══════════════════════════════════════╝
 ```
 
-> "The best way to predict the future is to build it."
+> `I don't just use technology. I want to understand how it works.`
 
 ---
 
-## `01 // ABOUT ME`
+### `01. WHOAMI`
 
-<img align="right" width="145" src="C:\Users\ASUS\Downloads\dextop.img.jpeg"/>
+```bash
+$ whoami
 
-- 👨‍💻 Hi, I'm **Amit Kumar**.
-- 🔐 Interested in Cybersecurity.
-- 🛡️ Learning Ethical Hacking.
-- 🐍 Exploring Python Programming.
-- 🐧 Exploring Linux & Networking.
-- 🌐 Interested in Web Development.
-- 🚀 Building projects and improving my skills.
+Amit Kumar
 
-<br clear="right"/>
+$ cat about.txt
+
+An aspiring developer exploring the world of
+Cybersecurity, Ethical Hacking and Programming.
+
+Currently learning:
+[+] Python
+[+] Linux
+[+] Networking
+[+] Web Development
+[+] Cybersecurity Fundamentals
+
+Mission: Learn. Experiment. Build. Secure.
+```
 
 ---
 
-## `02 // TECH ARSENAL`
+### `02. TECH_STACK`
 
 <div align="center">
 
-### PROGRAMMING & DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python,vscode,git,github&theme=dark" />
-
-### OPERATING SYSTEMS & TOOLS
-
-<img src="https://skillicons.dev/icons?i=linux,bash,windows&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,html,css,js,linux,bash,git,github,vscode&theme=dark" />
 
 </div>
 
 ---
 
-## `03 // CYBERSECURITY INTERESTS`
+### `03. SECURITY_LAB`
+
+```text
+[ CYBERSECURITY INTERESTS ]
+
+01  WEB SECURITY          [ LEARNING ]
+02  NETWORK SECURITY      [ LEARNING ]
+03  ETHICAL HACKING       [ LEARNING ]
+04  PYTHON AUTOMATION     [ EXPLORING ]
+05  LINUX                 [ EXPLORING ]
+06  WEB DEVELOPMENT       [ BUILDING ]
+```
+
+---
+
+### `04. GITHUB_INTELLIGENCE`
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/WEB%20SECURITY-00FF9C?style=for-the-badge&logo=googlechrome&logoColor=black"/>
-<img src="https://img.shields.io/badge/NETWORKING-00D9FF?style=for-the-badge&logo=cisco&logoColor=black"/>
-<img src="https://img.shields.io/badge/ETHICAL%20HACKING-FF003C?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-<img src="https://img.shields.io/badge/PYTHON-FFD43B?style=for-the-badge&logo=python&logoColor=black"/>
-<img src="https://img.shields.io/badge/LINUX-FFFFFF?style=for-the-badge&logo=linux&logoColor=black"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=apexeagle401-ui&show_icons=true&hide_border=true&bg_color=000000&title_color=00FF88&icon_color=00FF88&text_color=FFFFFF"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=apexeagle401-ui&layout=compact&hide_border=true&bg_color=000000&title_color=00FF88&text_color=FFFFFF"/>
+
+<br><br>
+
+<img width="75%" src="https://streak-stats.demolab.com/?user=apexeagle401-ui&theme=dark&hide_border=true&background=000000&ring=00FF88&fire=00FF88&currStreakLabel=00FF88"/>
 
 </div>
 
 ---
 
-## `04 // GITHUB COMMAND CENTER`
+### `05. ACTIVITY_MONITOR`
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=apexeagle401-ui&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=050A0F&title_color=00FF9C&icon_color=00D9FF&text_color=FFFFFF"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=apexeagle401-ui&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=050A0F&title_color=00FF9C&text_color=FFFFFF"/>
-
-<br>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=apexeagle401-ui&theme=dark&hide_border=true&background=050A0F&ring=00FF9C&fire=FF003C&currStreakLabel=00FF9C"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=apexeagle401-ui&bg_color=000000&color=00FF88&line=00FF88&point=FFFFFF&area=true&hide_border=true"/>
 
 </div>
 
 ---
 
-## `05 // CONTRIBUTION MATRIX`
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=apexeagle401-ui&bg_color=050A0F&color=00FF9C&line=00D9FF&point=FFFFFF&area=true&hide_border=true"/>
-
-</div>
-
----
-
-## `06 // MY PROJECTS`
-
-<div align="center">
-
-<a href="https://github.com/apexeagle401-ui?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE-MY%20PROJECTS-00FF9C?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</div>
-
----
-
-## `07 // CONNECT WITH ME`
+### `06. ESTABLISH_CONNECTION`
 
 <div align="center">
 
 <a href="https://youtube.com/@apexeagle-i4m">
-<img src="https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+<img src="https://img.shields.io/badge/YOUTUBE-00FF88?style=for-the-badge&logo=youtube&logoColor=black"/>
 </a>
 
 <a href="https://t.me/apexeagle401">
-<img src="https://img.shields.io/badge/TELEGRAM-0088CC?style=for-the-badge&logo=telegram&logoColor=white"/>
+<img src="https://img.shields.io/badge/TELEGRAM-00FF88?style=for-the-badge&logo=telegram&logoColor=black"/>
 </a>
 
 <a href="https://github.com/apexeagle401-ui">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-00FF88?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
-
-<br><br>
-
-**OPEN TO LEARNING • COLLABORATION • NEW IDEAS**
 
 </div>
 
@@ -144,14 +132,20 @@ Location   : India
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF9C,50:001B2E,100:000000&height=120&section=footer&animation=twinkling"/>
+```text
+[ SYSTEM MESSAGE ]
 
-### `SYSTEM STATUS: ALWAYS LEARNING`
+ACCESS TO KNOWLEDGE: UNLIMITED
+CURIOSITY          : HIGH
+LEARNING           : IN PROGRESS
+MISSION            : NEVER STOP EXPLORING
 
-**ACCESS GRANTED // AMIT KUMAR**
-
-`LEARN • CODE • BUILD • SECURE`
-
-</div>
 ```
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF88,50:003B2F,100:000000&height=100&section=footer"/>
+
+**AMIT.exe // END OF TRANSMISSION**
+
+`[ THINK DIFFERENTLY. CODE FEARLESSLY. STAY CURIOUS. ]`
+
+</div>
