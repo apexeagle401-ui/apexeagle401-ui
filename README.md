@@ -65,7 +65,7 @@
 
 
 
-## `06 // CONTRIBUTION ACTIVITY`
+## `05 // CONTRIBUTION ACTIVITY`
 
 <div align="center">
 
@@ -73,11 +73,11 @@
 
 </div>
 
-## `07 // PROJECT DATABASE`
+## `06 // PROJECT DATABASE`
 
 [![Explore repositories](https://img.shields.io/badge/OPEN_PROJECT_DATABASE-00ff88?style=for-the-badge&logo=github&logoColor=black)](https://github.com/apexeagle401-ui?tab=repositories)
 
-## `08 // ESTABLISH CONNECTION`
+## `07 // ESTABLISH CONNECTION`
 
 <div align="center">
 
