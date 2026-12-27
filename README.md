@@ -15,7 +15,12 @@
 </div>
 
 ---
-
+<div align="center">
+<img src="amit-portrait.png" width="220" alt="Amit Hacker Portrait">
+<br>
+<h2>☠️ AMIT.exe // UNDERGROUND HACKER</h2>
+<p>CYBERSECURITY • ETHICAL HACKING • DEVELOPMENT</p>
+</div>
 ## `01 // SYSTEM IDENTITY`
 
 ```text
