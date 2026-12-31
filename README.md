@@ -26,7 +26,7 @@
 ```text
 ┌─────────────────────────────────────────────────────┐
 │  USER       : Amit Kumar                             │
-│  HANDLE     : apexeagle401-ui                        │
+│  HANDLE     : AmitXploit                             │
 │  CODENAME   : AmitXploit                             │
 │  ROLE       : Aspiring Developer                     │
 │  FOCUS      : Cybersecurity / Ethical Hacking        │
