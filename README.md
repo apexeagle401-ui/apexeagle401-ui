@@ -2,7 +2,7 @@
 
 <img src="amit-banner.png" alt="AMIT.exe — Underground Cyberspace" width="100%">
 
-### `root@apexeagle401-ui:~$ whoami`
+### `root@AmitXploit:~$ whoami`
 
 **AMIT KUMAR** · Aspiring Developer · Cybersecurity Learner
 
@@ -27,7 +27,7 @@
 ┌─────────────────────────────────────────────────────┐
 │  USER       : Amit Kumar                             │
 │  HANDLE     : apexeagle401-ui                        │
-│  CODENAME   : APEX EAGLE                             │
+│  CODENAME   : AmitXploit                             │
 │  ROLE       : Aspiring Developer                     │
 │  FOCUS      : Cybersecurity / Ethical Hacking        │
 │  CURRENT    : Learning • Building • Practising       │
@@ -87,7 +87,7 @@
 
 **SYSTEM STATUS:** `LEARNING IN PROGRESS`
 
-`root@apexeagle401-ui:~$ exit`
+`root@AmitXploit:~$ exit`
 
 **AMIT.exe // END OF TRANSMISSION**
 
